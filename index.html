@@ -1219,7 +1219,8 @@ console.<span class="t-fn">log</span>(<span class="t-str">"ទិន្នន័
             <ul class="step-list">
                 <li><strong>Synchronous៖</strong> គឺជាការដំណើរការកូដម្តងមួយបន្ទាត់តាមលំដាប់ដោយ
                     <strong>រង់ចាំគ្នា</strong>
-                    (បន្ទាត់ក្រោយត្រូវរង់ចាំបន្ទាត់លើចប់សិន)។</li>
+                    (បន្ទាត់ក្រោយត្រូវរង់ចាំបន្ទាត់លើចប់សិន)។
+                </li>
                 <li><strong>Asynchronous៖</strong> គឺជាការដំណើរការកូដដោយ <strong>មិនបាច់រង់ចាំគ្នា</strong>
                     (បើកូដណាត្រូវការពេលយូរ វាទុកឱ្យរត់សិន ហើយទៅធ្វើកូដបន្ទាប់ភ្លាម)។</li>
             </ul>
@@ -1283,9 +1284,8 @@ console.<span class="t-fn">log</span>(<span class="t-str">"២. បន្តទ�
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
             <p class="step-text">
-                <strong>Error Handling</strong> គឺជាវិធីសាស្ត្រចាប់យក និងដោះស្រាយកំហុស (Runtime Errors)
-                ដែលអាចកើតឡើងពេលកូដកំពុងដំណើរការ (ដូចជាការបំប្លែង JSON ខុស ឬដាច់អ៊ីនធឺណិតពេលហៅ API)
-                ដើម្បីកុំឱ្យកម្មវិធីទាំងមូលគាំង (Crash)។
+                <strong>Error Handling</strong> គឺជាវិធីគ្រប់គ្រងកំហុស (Error) ដែលកើតឡើងពេលកូដកំពុងដំណើរការ
+                ដើម្បីកុំឱ្យកម្មវិធីគាំង ឬឈប់ដើរទាំងស្រុង។
             </p>
 
             <p class="step-heading">2. រចនាសម្ព័ន្ធទាំង ៣ របស់ try...catch:</p>
@@ -1353,11 +1353,12 @@ console.<span class="t-fn">log</span>(<span class="t-str">"២. បន្តទ�
             <h2 class="ch-title">16. Promises និងការទាញទិន្នន័យពី API (Async / Await)</h2>
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
-            <p class="step-text">
-                <strong>Promise</strong> គឺជាវត្ថុតំណាងឱ្យលទ្ធផលនៃការងារ Asynchronous ដែលនឹងទទួលបាននៅពេលអនាគត (មាន ៣
-                ស្ថានភាព៖ <em>Pending</em>, <em>Fulfilled</em>, <em>Rejected</em>)។ យើងប្រើ <strong>Fetch API</strong>
-                ជាមួយ <code class="ic">async / await</code> ដើម្បីទាញទិន្នន័យពី Server យ៉ាងងាយស្រួល។
-            </p>
+            <ul class="step-list">
+                <li><strong>Promise៖</strong> គឺជា «ការសន្យា» ថានឹងផ្តល់លទ្ធផលមកវិញពេលការងាររង់ចាំបញ្ចប់
+                    (កំពុងរង់ចាំ <em>Pending</em>, ជោគជ័យ <em>Fulfilled</em>, ឬបរាជ័យ <em>Rejected</em>)។</li>
+                <li><strong>API (Application Programming Interface)៖</strong> គឺជា «ស្ពាន» ឬអ្នកកណ្តាលសម្រាប់ភ្ជាប់
+                    និងដោះដូរទិន្នន័យរវាង Frontend និង Backend (Server)។</li>
+            </ul>
 
             <p class="step-heading">2. ជំហានទាញទិន្នន័យពី API ដោយប្រើ Async / Await:</p>
             <ul class="step-list">
