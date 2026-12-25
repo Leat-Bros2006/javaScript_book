@@ -131,23 +131,23 @@
                     <span class="toc-page">ទំព័រ 8</span>
                 </a>
                 <a href="#chapter-6" class="toc-row">
-                    <div class="toc-left"><span class="toc-num">06.</span><span class="toc-title">ការបង្កើត Functions
-                            &amp; Arrow Function</span></div>
+                    <div class="toc-left"><span class="toc-num">06.</span><span class="toc-title">ប្រភេទទិន្នន័យ
+                            Arrays</span></div>
                     <span class="toc-page">ទំព័រ 9</span>
                 </a>
                 <a href="#chapter-7" class="toc-row">
-                    <div class="toc-left"><span class="toc-num">07.</span><span class="toc-title"> ប្រភេទទិន្នន័យ Arrays
-                    </div>
+                    <div class="toc-left"><span class="toc-num">07.</span><span class="toc-title">Array Methods (map,
+                            filter, reduce)</span></div>
                     <span class="toc-page">ទំព័រ 10</span>
                 </a>
                 <a href="#chapter-8" class="toc-row">
-                    <div class="toc-left"><span class="toc-num">08.</span><span class="toc-title">Array Methods (map,
-                            filter, reduce)</span></div>
+                    <div class="toc-left"><span class="toc-num">08.</span><span class="toc-title">ប្រភេទទិន្នន័យ
+                            Objects</span></div>
                     <span class="toc-page">ទំព័រ 11</span>
                 </a>
                 <a href="#chapter-9" class="toc-row">
-                    <div class="toc-left"><span class="toc-num">09.</span><span class="toc-title">ការគ្រប់គ្រងទិន្នន័យ
-                            Objects</span></div>
+                    <div class="toc-left"><span class="toc-num">09.</span><span class="toc-title">Functions
+                            &amp; Arrow Function</span></div>
                     <span class="toc-page">ទំព័រ 12</span>
                 </a>
                 <a href="#chapter-10" class="toc-row">
@@ -156,7 +156,7 @@
                     <span class="toc-page">ទំព័រ 13</span>
                 </a>
                 <a href="#chapter-11" class="toc-row">
-                    <div class="toc-left"><span class="toc-num">11.</span><span class="toc-title">សេចក្តីផ្តើមអំពី DOM
+                    <div class="toc-left"><span class="toc-num">11.</span><span class="toc-title">ស្វែងយល់អំពី DOM
                             Manipulation</span></div>
                     <span class="toc-page">ទំព័រ 14</span>
                 </a>
@@ -485,7 +485,8 @@ console.<span class="t-fn">log</span>(<span class="t-kw">typeof</span> courseNam
                     ឃ. Logical Operators (ប្រមាណវិធីតក្កវិទ្យា)៖
                 </p>
                 <ul class="step-list" style="margin-bottom: 4px; line-height: 1.42;">
-                    <li><code class="ic">&amp;&amp;</code> <strong>(AND)៖</strong> ពិត (<code class="ic">true</code>)
+                    <li><code class="ic lig-and">&amp;&amp;</code> <strong>(AND)៖</strong> ពិត (<code
+                            class="ic">true</code>)
                         លុះត្រាតែលក្ខខណ្ឌទាំងពីរពិតដូចគ្នា។</li>
                     <li><code class="ic">||</code> <strong>(OR)៖</strong> ពិត (<code class="ic">true</code>)
                         ប្រសិនបើមានលក្ខខណ្ឌយ៉ាងតិចមួយពិត។</li>
@@ -644,76 +645,16 @@ console.<span class="t-fn">log</span>(<span class="t-str">"លទ្ធផល៖
     </section>
 
     <!-- ====================================================================
-         ទំព័រ 9: CHAPTER 06 - FUNCTIONS
+         ទំព័រ 9: CHAPTER 06 - ARRAYS
          ==================================================================== -->
     <section class="page" id="chapter-6">
         <div class="page-body">
             <header class="page-top-header">
                 <a href="#toc">JavaScript (ES6+)</a>
-                <span>06. Functions</span>
+                <span>06. Arrays</span>
             </header>
 
-            <h2 class="ch-title">06. ការបង្កើត និងប្រើប្រាស់ Functions</h2>
-
-            <p class="step-heading">1. Definition (និយមន័យ):</p>
-            <p class="step-text">
-                <strong>Function</strong> គឺជាបណ្តុំកូដដែលត្រូវបានបង្កើតឡើងសម្រាប់បំពេញមុខងារជាក់លាក់ណាមួយ
-                ហើយយើងអាចហៅវាមកប្រើប្រាស់ឡើងវិញ (Reusable) បានគ្រប់ពេលដោយគ្រាន់តែហៅឈ្មោះរបស់វា។
-            </p>
-
-            <p class="step-heading">2. ទម្រង់សរសេរ និងធាតុសំខាន់ៗរបស់ Function៖</p>
-            <ul class="step-list" style="margin-bottom: 4px; line-height: 1.42;">
-                <li><strong>Function Declaration៖</strong> ប្រកាសដោយប្រើពាក្យគន្លឹះ <code
-                        class="ic">function name(params) { ... }</code>។</li>
-                <li><strong>Arrow Function (ES6+)៖</strong> ទម្រង់សរសេរខ្លីទំនើប <code
-                        class="ic">const name = (params) =&gt; { ... }</code> (និយមប្រើបំផុតក្នុង React/Node)។</li>
-                <li><strong>Parameters៖</strong> ឈ្មោះ Variable សម្រាប់ទទួលតម្លៃនៅពេលគេហៅ Function ប្រើ (ឧ. <code
-                        class="ic">studentName</code> ក្នុង <code class="ic">greet(studentName)</code>)។</li>
-                <li><strong>Arguments៖</strong> តម្លៃដែលយើងបញ្ជូនទៅឱ្យ Parameter ពេលហៅ Function ប្រើ (ឧ. <code
-                        class="ic">"សុខា"</code> ក្នុង <code class="ic">greet("សុខា")</code>)។</li>
-                <li><code class="ic">return</code> <strong>៖</strong> បញ្ជូនលទ្ធផលត្រឡប់ចេញពី Function
-                    ទៅឱ្យកន្លែងដែលបានហៅវា និងបញ្ចប់ការដំណើរការក្នុង Function ត្រឹមហ្នឹង។</li>
-            </ul>
-
-            <p class="step-heading" style="margin-top: 5px;">3. Syntax (ទម្រង់កូដ):</p>
-            <div class="code-box" style="padding: 7px 12px; margin: 3px 0 5px 0;">
-                <pre
-                    style="line-height: 1.4;"><span class="t-com">// ១. Function Declaration (studentName ជា Parameter)</span>
-<span class="t-kw">function</span> <span class="t-fn">greet</span>(studentName) {
-  <span class="t-kw">return</span> <span class="t-str">"សួស្តី "</span> + studentName + <span class="t-str">"!"</span>;
-}
-
-<span class="t-com">// ២. Arrow Function (សរសេរខ្លី ១ បន្ទាត់)</span>
-<span class="t-kw">const</span> <span class="t-fn">calcTotal</span> = (price, qty) =&gt; price * qty;
-
-<span class="t-com">// "សុខា", 15, 2 ជា Arguments</span>
-console.<span class="t-fn">log</span>(<span class="t-fn">greet</span>(<span class="t-str">"សុខា"</span>));
-console.<span class="t-fn">log</span>(<span class="t-str">"តម្លៃសរុប៖ $"</span> + <span class="t-fn">calcTotal</span>(<span class="t-num">15</span>, <span class="t-num">2</span>));</pre>
-            </div>
-
-            <div class="summary-box" style="margin-top: 5px; padding: 6px 12px;">
-                <strong>4. Summary (សង្ខេបមេរៀន)៖</strong> Function ជួយរៀបចំកូដឱ្យមានរបៀប និងប្រើឡើងវិញបាន ដោយ
-                <strong>Arrow Function (<code class="ic">=&gt;</code>)</strong> ជាជម្រើសពេញនិយមបំផុតក្នុង ES6+។
-            </div>
-        </div>
-
-        <footer class="page-foot">
-            <span class="author-credit">រៀបចំដោយ៖ លាត ប្រុស</span>
-            <span class="page-num">ទំព័រ 9</span>
-        </footer>
-    </section>
-
-    <!-- ====================================================================
-         ទំព័រ 10: CHAPTER 07 - ARRAYS
-         ==================================================================== -->
-    <section class="page" id="chapter-7">
-        <div class="page-body">
-            <header class="page-top-header">
-                <a href="#toc">JavaScript (ES6+)</a>
-                <span>07. Arrays</span>
-            </header>
-
-            <h2 class="ch-title">07. ប្រភេទទិន្នន័យ Arrays</h2>
+            <h2 class="ch-title">06. ប្រភេទទិន្នន័យ Arrays</h2>
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
             <p class="step-text">
@@ -771,21 +712,21 @@ console.<span class="t-fn">log</span>(courses.<span class="t-fn">includes</span>
 
         <footer class="page-foot">
             <span class="author-credit">រៀបចំដោយ៖ លាត ប្រុស</span>
-            <span class="page-num">ទំព័រ 10</span>
+            <span class="page-num">ទំព័រ 9</span>
         </footer>
     </section>
 
     <!-- ====================================================================
-         ទំព័រ 11: CHAPTER 08 - ARRAY METHODS
+         ទំព័រ 10: CHAPTER 07 - ARRAY METHODS
          ==================================================================== -->
-    <section class="page" id="chapter-8">
+    <section class="page" id="chapter-7">
         <div class="page-body">
             <header class="page-top-header">
                 <a href="#toc">JavaScript (ES6+)</a>
-                <span>08. Modern Array Methods</span>
+                <span>07. Modern Array Methods</span>
             </header>
 
-            <h2 class="ch-title">08. Array Methods សំខាន់ៗ (map, filter, find, reduce)</h2>
+            <h2 class="ch-title">07. Array Methods សំខាន់ៗ (map, filter, find, reduce)</h2>
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
             <p class="step-text">
@@ -841,21 +782,21 @@ console.<span class="t-fn">log</span>({ expensive, discounted, total });</pre>
 
         <footer class="page-foot">
             <span class="author-credit">រៀបចំដោយ៖ លាត ប្រុស</span>
-            <span class="page-num">ទំព័រ 11</span>
+            <span class="page-num">ទំព័រ 10</span>
         </footer>
     </section>
 
     <!-- ====================================================================
-         ទំព័រ 12: CHAPTER 09 - OBJECTS
+         ទំព័រ 11: CHAPTER 08 - OBJECTS
          ==================================================================== -->
-    <section class="page" id="chapter-9">
+    <section class="page" id="chapter-8">
         <div class="page-body">
             <header class="page-top-header">
                 <a href="#toc">JavaScript (ES6+)</a>
-                <span>09. Objects</span>
+                <span>08. Objects</span>
             </header>
 
-            <h2 class="ch-title">09. ការគ្រប់គ្រងទិន្នន័យជាមួយ Objects</h2>
+            <h2 class="ch-title">08. ប្រភេទទិន្នន័យ Objects</h2>
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
             <p class="step-text">
@@ -906,6 +847,66 @@ console.<span class="t-fn">log</span>(student.<span class="t-fn">introduce</span
             <div class="summary-box">
                 <strong>5. Summary (សង្ខេបមេរៀន)៖</strong> Object រៀបចំទិន្នន័យជា <code class="ic">key: value</code>
                 ហើយហៅប្រើតាម <code class="ic">object.key</code> ដើម្បីងាយស្រួលគ្រប់គ្រងទិន្នន័យស្មុគស្មាញ។
+            </div>
+        </div>
+
+        <footer class="page-foot">
+            <span class="author-credit">រៀបចំដោយ៖ លាត ប្រុស</span>
+            <span class="page-num">ទំព័រ 11</span>
+        </footer>
+    </section>
+
+    <!-- ====================================================================
+         ទំព័រ 12: CHAPTER 09 - FUNCTIONS
+         ==================================================================== -->
+    <section class="page" id="chapter-9">
+        <div class="page-body">
+            <header class="page-top-header">
+                <a href="#toc">JavaScript (ES6+)</a>
+                <span>09. Functions</span>
+            </header>
+
+            <h2 class="ch-title">09. ការបង្កើត និងប្រើប្រាស់ Functions</h2>
+
+            <p class="step-heading">1. Definition (និយមន័យ):</p>
+            <p class="step-text">
+                <strong>Function</strong> គឺជាបណ្តុំកូដដែលត្រូវបានបង្កើតឡើងសម្រាប់បំពេញមុខងារជាក់លាក់ណាមួយ
+                ហើយយើងអាចហៅវាមកប្រើប្រាស់ឡើងវិញ (Reusable) បានគ្រប់ពេលដោយគ្រាន់តែហៅឈ្មោះរបស់វា។
+            </p>
+
+            <p class="step-heading">2. ទម្រង់សរសេរ និងធាតុសំខាន់ៗរបស់ Function៖</p>
+            <ul class="step-list" style="margin-bottom: 4px; line-height: 1.42;">
+                <li><strong>Function Declaration៖</strong> ប្រកាសដោយប្រើពាក្យគន្លឹះ <code
+                        class="ic">function name(params) { ... }</code>។</li>
+                <li><strong>Arrow Function (ES6+)៖</strong> ទម្រង់សរសេរខ្លីទំនើប <code
+                        class="ic">const name = (params) =&gt; { ... }</code> (និយមប្រើបំផុតក្នុង React/Node)។</li>
+                <li><strong>Parameters៖</strong> ឈ្មោះ Variable សម្រាប់ទទួលតម្លៃនៅពេលគេហៅ Function ប្រើ (ឧ. <code
+                        class="ic">studentName</code> ក្នុង <code class="ic">greet(studentName)</code>)។</li>
+                <li><strong>Arguments៖</strong> តម្លៃដែលយើងបញ្ជូនទៅឱ្យ Parameter ពេលហៅ Function ប្រើ (ឧ. <code
+                        class="ic">"សុខា"</code> ក្នុង <code class="ic">greet("សុខា")</code>)។</li>
+                <li><code class="ic">return</code> <strong>៖</strong> បញ្ជូនលទ្ធផលត្រឡប់ចេញពី Function
+                    ទៅឱ្យកន្លែងដែលបានហៅវា និងបញ្ចប់ការដំណើរការក្នុង Function ត្រឹមហ្នឹង។</li>
+            </ul>
+
+            <p class="step-heading" style="margin-top: 5px;">3. Syntax (ទម្រង់កូដ):</p>
+            <div class="code-box" style="padding: 7px 12px; margin: 3px 0 5px 0;">
+                <pre
+                    style="line-height: 1.4;"><span class="t-com">// ១. Function Declaration (studentName ជា Parameter)</span>
+<span class="t-kw">function</span> <span class="t-fn">greet</span>(studentName) {
+  <span class="t-kw">return</span> <span class="t-str">"សួស្តី "</span> + studentName + <span class="t-str">"!"</span>;
+}
+
+<span class="t-com">// ២. Arrow Function (សរសេរខ្លី ១ បន្ទាត់)</span>
+<span class="t-kw">const</span> <span class="t-fn">calcTotal</span> = (price, qty) =&gt; price * qty;
+
+<span class="t-com">// "សុខា", 15, 2 ជា Arguments</span>
+console.<span class="t-fn">log</span>(<span class="t-fn">greet</span>(<span class="t-str">"សុខា"</span>));
+console.<span class="t-fn">log</span>(<span class="t-str">"តម្លៃសរុប៖ $"</span> + <span class="t-fn">calcTotal</span>(<span class="t-num">15</span>, <span class="t-num">2</span>));</pre>
+            </div>
+
+            <div class="summary-box" style="margin-top: 5px; padding: 6px 12px;">
+                <strong>4. Summary (សង្ខេបមេរៀន)៖</strong> Function ជួយរៀបចំកូដឱ្យមានរបៀប និងប្រើឡើងវិញបាន ដោយ
+                <strong>Arrow Function (<code class="ic">=&gt;</code>)</strong> ជាជម្រើសពេញនិយមបំផុតក្នុង ES6+។
             </div>
         </div>
 
@@ -990,54 +991,61 @@ console.<span class="t-fn">log</span>(`${fullName} (${role}) -&gt;`, combined);<
                 <span>11. DOM Manipulation</span>
             </header>
 
-            <h2 class="ch-title">11. សេចក្តីផ្តើមអំពី DOM Manipulation</h2>
+            <h2 class="ch-title">11. ស្វែងយល់អំពី DOM Manipulation</h2>
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
             <p class="step-text">
-                <strong>DOM (Document Object Model)</strong> គឺជាគំរូរចនាសម្ព័ន្ធដើមឈើ (Tree Structure) ដែល Browser
-                បង្កើតចេញពីកូដ HTML ដើម្បីឱ្យ JavaScript អាចចាប់យក កែប្រែអត្ថបទ ផ្លាស់ប្តូរពណ៌ CSS
-                ឬបង្កើតធាតុថ្មីលើទំព័រ Web បាន។
+                <strong>DOM (Document Object Model)</strong> គឺសំដៅលើការដែលឱ្យ <strong>JavaScript</strong>
+                ចូលមកគ្រប់គ្រង និងកែប្រែតម្លៃនៅក្នុង <strong>HTML</strong>, <strong>CSS</strong>។
             </p>
 
-            <p class="step-heading">2. វិធីចាប់ និងកែប្រែធាតុ HTML សំខាន់ៗ៖</p>
-            <ul class="step-list">
-                <li><code class="ic">document.querySelector(".class")</code> <strong>៖</strong> ចាប់យកធាតុ HTML ទីមួយតាម
-                    CSS Selector (<code class="ic">#id</code>, <code class="ic">.class</code>, <code
-                        class="ic">tag</code>)។</li>
-                <li><code class="ic">element.textContent</code> / <code class="ic">innerHTML</code> <strong>៖</strong>
-                    កែប្រែអត្ថបទ ឬបញ្ចូលកូដ HTML ថ្មីទៅក្នុងធាតុនោះ។</li>
-                <li><code class="ic">element.classList.toggle("active")</code> <strong>៖</strong> បន្ថែម ឬដក Class CSS
-                    ដើម្បីផ្លាស់ប្តូររចនាបថ។</li>
+            <p class="step-heading">2. វិធីចាប់យកធាតុ HTML (DOM Selectors)៖</p>
+            <ul class="step-list" style="margin-bottom: 4px; line-height: 1.38;">
+                <li><code class="ic">document.getElementById("id")</code> <strong>៖</strong> ចាប់យកធាតុ HTML តាមឈ្មោះ
+                    <code class="ic">id</code> (ត្រឡប់ធាតុតែ ១ គត់)។
+                </li>
+                <li><code class="ic">document.getElementsByClassName("class")</code> <strong>៖</strong>
+                    ចាប់យកធាតុទាំងអស់ដែលមាន
+                    <code class="ic">class</code> ដូចគ្នា (ជាបញ្ជី HTMLCollection)។
+                </li>
+                <li><code class="ic">document.querySelector(".class")</code> <strong>៖</strong> ចាប់យកធាតុដំបូងតាម CSS
+                    Selector (<code class="ic">#id</code>, <code class="ic">.class</code>, <code class="ic">tag</code>)។
+                </li>
+                <li><code class="ic">document.querySelectorAll("p")</code> <strong>៖</strong>
+                    ចាប់យកធាតុទាំងអស់ដែលត្រូវតាម
+                    CSS Selector (ជាបញ្ជី NodeList)។</li>
             </ul>
 
-            <p class="step-heading">3. Syntax (ទម្រង់កូដ):</p>
-            <div class="code-box">
-                <pre><span class="t-com">&lt;!-- HTML: &lt;p id="msg"&gt;អត្ថបទដើម&lt;/p&gt; --&gt;</span>
-<span class="t-kw">const</span> msgEl = document.<span class="t-fn">querySelector</span>(<span class="t-str">"#msg"</span>);
+            <p class="step-heading" style="margin-top: 4px;">3. ការកែប្រែខ្លឹមសារ និង Class CSS (Content &amp;
+                classList)៖</p>
+            <ul class="step-list" style="margin-bottom: 4px; line-height: 1.38;">
+                <li><code class="ic">element.textContent</code> <strong>៖</strong> បោះតម្លៃជាអត្ថបទធម្មតាចូលក្នុង HTML
+                    (មិនអាចបោះជា Tag HTML)។</li>
+                <li><code class="ic">element.innerHTML</code> <strong>៖</strong> បោះតម្លៃជាអត្ថបទ ឬកូដ HTML ចូលក្នុង
+                    HTML (អាចបោះជា Tag HTML បាន)។</li>
+                <li><code class="ic">element.classList.add("active")</code> <strong>៖</strong> បន្ថែម Class CSS
+                    ថ្មីទៅលើធាតុ។</li>
+                <li><code class="ic">element.classList.remove("active")</code> <strong>៖</strong> ដក Class CSS
+                    ចេញពីធាតុ។</li>
+                <li><code class="ic">element.classList.toggle("active")</code> <strong>៖</strong> បើក/បិទ Class CSS
+                    ដោយស្វ័យប្រវត្តិ (បើមិនទាន់មានវាបន្ថែម បើមានហើយវាដកចេញ)។</li>
+            </ul>
+
+            <p class="step-heading" style="margin-top: 4px;">4. Syntax (ទម្រង់កូដ):</p>
+            <div class="code-box" style="padding: 6px 12px; margin: 3px 0 4px 0;">
+                <pre style="line-height: 1.38;"><span class="t-com">&lt;!-- HTML: &lt;p id="msg"&gt;អត្ថបទដើម&lt;/p&gt; --&gt;</span>
+<span class="t-kw">const</span> msgEl = document.<span class="t-fn">getElementById</span>(<span class="t-str">"msg"</span>);
 
 msgEl.textContent = <span class="t-str">"បានផ្លាស់ប្តូរតាម JavaScript DOM!"</span>;
 msgEl.style.color = <span class="t-str">"#047857"</span>;
-msgEl.style.fontWeight = <span class="t-str">"bold"</span>;</pre>
+msgEl.classList.<span class="t-fn">toggle</span>(<span class="t-str">"active"</span>);</pre>
             </div>
 
-            <p class="step-heading">4. Output (លទ្ធផលនៅលើ Browser):</p>
-            <div class="browser-window">
-                <div class="browser-header">
-                    <div class="browser-dots"><span class="browser-dot dot-red"></span><span
-                            class="browser-dot dot-yellow"></span><span class="browser-dot dot-green"></span></div>
-                    <div class="browser-url-bar">http://localhost:5500</div>
-                </div>
-                <div class="browser-canvas">
-                    <p style="margin:0; color:#047857; font-weight:700; font-size:0.86rem;">
-                        បានផ្លាស់ប្តូរតាម JavaScript DOM!
-                    </p>
-                </div>
-            </div>
-
-            <div class="summary-box">
-                <strong>5. Summary (សង្ខេបមេរៀន)៖</strong> ប្រើ <code class="ic">querySelector()</code> ដើម្បីចាប់យកធាតុ
-                HTML ហើយប្រើ <code class="ic">textContent</code> និង <code class="ic">classList</code>
-                ដើម្បីកែប្រែទិន្នន័យ និង Style។
+            <div class="summary-box" style="margin-top: 4px; padding: 6px 12px;">
+                <strong>5. Summary (សង្ខេបមេរៀន)៖</strong> ប្រើ <code class="ic">getElementById()</code> ឬ <code
+                    class="ic">querySelector()</code> ដើម្បីចាប់យកធាតុ HTML ហើយប្រើ <code class="ic">textContent</code>
+                និង <code class="ic">classList</code> (<code class="ic">add</code>, <code class="ic">remove</code>,
+                <code class="ic">toggle</code>) ដើម្បីកែប្រែទិន្នន័យ និង Style។
             </div>
         </div>
 
@@ -1060,11 +1068,12 @@ msgEl.style.fontWeight = <span class="t-str">"bold"</span>;</pre>
             <h2 class="ch-title">12. ការគ្រប់គ្រង Events (Event Listeners)</h2>
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
-            <p class="step-text">
-                <strong>Event</strong> គឺជាសកម្មភាពដែលកើតឡើងនៅលើគេហទំព័រ (ដូចជាការចុចប៊ូតុង ការវាយអក្សរ ឬការបញ្ជូន
-                Form)។ យើងប្រើ <code class="ic">addEventListener()</code> ដើម្បីចាំស្តាប់
-                និងឆ្លើយតបទៅនឹងសកម្មភាពទាំងនោះ។
-            </p>
+            <ul class="step-list">
+                <li><strong>Event៖</strong> គឺជាសកម្មភាពដែលកើតឡើងនៅលើគេហទំព័រ (ដូចជាការចុចប៊ូតុង ការវាយអក្សរ ឬការបញ្ជូន
+                    Form)។</li>
+                <li><code class="ic">addEventListener()</code> <strong>៖</strong> ប្រើសម្រាប់ចាំស្តាប់
+                    និងឆ្លើយតបទៅនឹងសកម្មភាពទាំងនោះ។</li>
+            </ul>
 
             <p class="step-heading">2. ប្រភេទ Events ដែលប្រើញឹកញាប់បំផុត៖</p>
             <ul class="step-list">
@@ -1131,24 +1140,32 @@ btn.<span class="t-fn">addEventListener</span>(<span class="t-str">"click"</span
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
             <p class="step-text">
-                <strong>localStorage</strong> គឺជាកន្លែងផ្ទុកទិន្នន័យនៅក្នុង Web Browser ដែលរក្សាទិន្នន័យទុកបានយូរ
-                ទោះបីជាអ្នកប្រើប្រាស់បិទ Tab ឬ Refresh ទំព័រក៏ដោយ។ ដោយសារវាផ្ទុកបានតែជាអក្សរ (String) យើងត្រូវប្រើ
-                <strong>JSON</strong> ដើម្បីបំប្លែង Array/Object។
+                <strong>localStorage</strong> គឺជាកន្លែងផ្ទុកទិន្នន័យនៅក្នុង Web Browser ដែលរក្សាទុកទិន្នន័យ
+                ទោះបីជាអ្នកប្រើប្រាស់បិទ Tab ឬ Refresh ទំព័រក៏ដោយ (ផ្ទុកបានតែជា String)។
             </p>
 
             <p class="step-heading">2. មុខងារសំខាន់ៗរបស់ localStorage និង JSON:</p>
-            <ul class="step-list">
+            <ul class="step-list" style="margin-bottom: 4px; line-height: 1.38;">
                 <li><code class="ic">JSON.stringify(data)</code> <strong>៖</strong> បំប្លែង Array ឬ Object ឱ្យទៅជាអក្សរ
                     JSON String មុនពេលរក្សាទុក។</li>
                 <li><code class="ic">JSON.parse(str)</code> <strong>៖</strong> បំប្លែងអក្សរ JSON String ត្រឡប់មកជា Array
                     ឬ Object ដើមវិញ។</li>
-                <li><code class="ic">localStorage.setItem(k, v)</code> / <code class="ic">getItem(k)</code> / <code
-                        class="ic">removeItem(k)</code> <strong>៖</strong> រក្សាទុក ទាញយក និងលុបទិន្នន័យ។</li>
+                <li><code class="ic">localStorage.setItem(key, value)</code> <strong>៖</strong> រក្សាទុក
+                    ឬកែប្រែទិន្នន័យចូលក្នុង localStorage។</li>
+                <li><code class="ic">localStorage.getItem(key)</code> <strong>៖</strong> ទាញយកទិន្នន័យមកប្រើវិញតាមឈ្មោះ
+                    <code class="ic">key</code> (ត្រឡប់ <code class="ic">null</code> បើរកមិនឃើញ)។
+                </li>
+                <li><code class="ic">localStorage.removeItem(key)</code> <strong>៖</strong>
+                    លុបទិន្នន័យជាក់លាក់ណាមួយចេញតាមឈ្មោះ
+                    <code class="ic">key</code>។
+                </li>
+                <li><code class="ic">localStorage.clear()</code> <strong>៖</strong> លុបទិន្នន័យទាំងអស់ចេញពី
+                    localStorage។</li>
             </ul>
 
-            <p class="step-heading">3. Syntax (ទម្រង់កូដ):</p>
-            <div class="code-box">
-                <pre><span class="t-kw">const</span> tasks = [<span class="t-str">"រៀន JS"</span>, <span class="t-str">"ធ្វើលំហាត់"</span>];
+            <p class="step-heading" style="margin-top: 4px;">3. Syntax (ទម្រង់កូដ):</p>
+            <div class="code-box" style="padding: 6px 12px; margin: 3px 0 4px 0;">
+                <pre style="line-height: 1.38;"><span class="t-kw">const</span> tasks = [<span class="t-str">"រៀន JS"</span>, <span class="t-str">"ធ្វើលំហាត់"</span>];
 
 <span class="t-com">// ១. រក្សាទុកចូល localStorage</span>
 localStorage.<span class="t-fn">setItem</span>(<span class="t-str">"myTasks"</span>, JSON.<span class="t-fn">stringify</span>(tasks));
@@ -1158,8 +1175,8 @@ localStorage.<span class="t-fn">setItem</span>(<span class="t-str">"myTasks"</sp
 console.<span class="t-fn">log</span>(<span class="t-str">"ទិន្នន័យដែលបានរក្សាទុក៖"</span>, saved);</pre>
             </div>
 
-            <p class="step-heading">4. Output (លទ្ធផលនៅលើ Console):</p>
-            <div class="browser-window">
+            <p class="step-heading" style="margin-top: 4px;">4. Output (លទ្ធផលនៅលើ Console):</p>
+            <div class="browser-window" style="margin: 3px 0 4px 0;">
                 <div class="browser-header">
                     <div class="browser-dots"><span class="browser-dot dot-red"></span><span
                             class="browser-dot dot-yellow"></span><span class="browser-dot dot-green"></span></div>
@@ -1172,10 +1189,11 @@ console.<span class="t-fn">log</span>(<span class="t-str">"ទិន្នន័
                 </div>
             </div>
 
-            <div class="summary-box">
+            <div class="summary-box" style="margin-top: 4px; padding: 6px 12px;">
                 <strong>5. Summary (សង្ខេបមេរៀន)៖</strong> ប្រើ <code class="ic">JSON.stringify()</code>
-                ពេលរក្សាទុកជាមួយ <code class="ic">setItem()</code> និងប្រើ <code class="ic">JSON.parse()</code>
-                ពេលទាញយកដោយ <code class="ic">getItem()</code>។
+                ពេលរក្សាទុកជាមួយ <code class="ic">setItem()</code>, <code class="ic">JSON.parse()</code>
+                ពេលទាញយកដោយ <code class="ic">getItem()</code> និងប្រើ <code class="ic">removeItem()</code> / <code
+                    class="ic">clear()</code> ដើម្បីលុបទិន្នន័យ។
             </div>
         </div>
 
@@ -1198,12 +1216,13 @@ console.<span class="t-fn">log</span>(<span class="t-str">"ទិន្នន័
             <h2 class="ch-title">14. Synchronous vs Asynchronous និង Timers</h2>
 
             <p class="step-heading">1. Definition (និយមន័យ):</p>
-            <p class="step-text">
-                <strong>Synchronous</strong> គឺជាការដំណើរការកូដម្តងមួយបន្ទាត់តាមលំដាប់
-                (បន្ទាត់ក្រោយត្រូវរង់ចាំបន្ទាត់លើចប់សិន)។ ចំណែក <strong>Asynchronous</strong>
-                គឺជាការដំណើរការការងារដែលត្រូវរង់ចាំ (ដូចជាការកំណត់ម៉ោង ឬទាញ API) នៅផ្ទៃខាងក្រោយ
-                ដោយមិនបង្អាក់កូដបន្ទាប់ឡើយ។
-            </p>
+            <ul class="step-list">
+                <li><strong>Synchronous៖</strong> គឺជាការដំណើរការកូដម្តងមួយបន្ទាត់តាមលំដាប់ដោយ
+                    <strong>រង់ចាំគ្នា</strong>
+                    (បន្ទាត់ក្រោយត្រូវរង់ចាំបន្ទាត់លើចប់សិន)។</li>
+                <li><strong>Asynchronous៖</strong> គឺជាការដំណើរការកូដដោយ <strong>មិនបាច់រង់ចាំគ្នា</strong>
+                    (បើកូដណាត្រូវការពេលយូរ វាទុកឱ្យរត់សិន ហើយទៅធ្វើកូដបន្ទាប់ភ្លាម)។</li>
+            </ul>
 
             <p class="step-heading">2. ឧបករណ៍កំណត់ពេល Asynchronous ក្នុង JS:</p>
             <ul class="step-list">
