@@ -1416,119 +1416,18 @@ console.<span class="t-fn">log</span>(<span class="t-str">"២. បន្តទ�
     </section>
 
     <!-- ====================================================================
-         ទំព័រ 20: CHAPTER 17 - PRACTICAL EXERCISES
-         ==================================================================== -->
-    <section class="page" id="chapter-17">
-        <div class="page-body">
-            <header class="page-top-header">
-                <a href="#toc">JavaScript (ES6+)</a>
-                <span>17. Practical Exercises</span>
-            </header>
-
-            <h2 class="ch-title">17. លំហាត់អនុវត្តគ្រឹះ និងការដោះស្រាយបញ្ហា</h2>
-
-            <p class="step-heading">លំហាត់ទី ១៖ គណនាពិន្ទុ និងកំណត់និទ្ទេសសិស្ស (Logic &amp; Function)</p>
-            <p class="step-text">
-                ចូរបង្កើត Arrow Function ឈ្មោះ <code class="ic">checkGrade(score)</code> ដែលទទួលយកពិន្ទុពី <code
-                    class="ic">0-100</code> រួចត្រឡប់និទ្ទេស៖ <code class="ic">&gt;= 90: "A"</code>, <code
-                    class="ic">&gt;= 80: "B"</code>, <code class="ic">&gt;= 70: "C"</code>, <code
-                    class="ic">&gt;= 50: "D"</code> និងក្រោម <code class="ic">50: "F"</code>។
-            </p>
-
-            <p class="step-heading">លំហាត់ទី ២៖ ចម្រោះ និងគណនាតម្លៃទំនិញក្នុងកន្ត្រក (Array Methods)</p>
-            <div class="code-box">
-                <pre><span class="t-kw">const</span> cart = [
-  { name: <span class="t-str">"Keyboard"</span>, price: <span class="t-num">35</span>, inStock: <span class="t-kw">true</span> },
-  { name: <span class="t-str">"Mouse"</span>, price: <span class="t-num">15</span>, inStock: <span class="t-kw">false</span> },
-  { name: <span class="t-str">"Monitor"</span>, price: <span class="t-num">150</span>, inStock: <span class="t-kw">true</span> }
-];
-<span class="t-com">// ភារកិច្ច៖</span>
-<span class="t-com">// ១. ប្រើ .filter() ទាញយកតែទំនិញដែលមាន inStock === true</span>
-<span class="t-com">// ២. ប្រើ .reduce() គណនាតម្លៃសរុបរបស់ទំនិញដែលមានក្នុងស្តុក</span></pre>
-            </div>
-
-            <p class="step-heading">លំហាត់ទី ៣៖ កម្មវិធីប្តូរពណ៌ផ្ទៃខាងក្រោយ (DOM &amp; Events)</p>
-            <ul class="step-list">
-                <li>បង្កើតប៊ូតុង <code class="ic">&lt;button id="toggleTheme"&gt;Dark Mode&lt;/button&gt;</code> នៅក្នុង
-                    HTML។</li>
-                <li>សរសេរកូដ JS ប្រើ <code class="ic">addEventListener("click", ...)</code> ដើម្បីប្តូរពណ៌ផ្ទៃ <code
-                        class="ic">document.body</code> រវាងពណ៌ស និងពណ៌ខ្មៅ ព្រមទាំងប្តូរអក្សរលើប៊ូតុងទៅជា <em>"Light
-                        Mode"</em>។</li>
-            </ul>
-
-            <div class="summary-box">
-                <strong>គន្លឹះអនុវត្ត៖</strong> សូមសាកល្បងសរសេរកូដដោយខ្លួនឯងក្នុង VS Code រួចបើក Console (F12)
-                ដើម្បីផ្ទៀងផ្ទាត់លទ្ធផលនៃលំហាត់នីមួយៗ។
-            </div>
-        </div>
-
-        <footer class="page-foot">
-            <span class="author-credit">រៀបចំដោយ៖ លាត ប្រុស</span>
-            <span class="page-num">ទំព័រ 20</span>
-        </footer>
-    </section>
-
-    <!-- ====================================================================
-         ទំព័រ 21: CHAPTER 18 - MINI PROJECTS
-         ==================================================================== -->
-    <section class="page" id="chapter-18">
-        <div class="page-body">
-            <header class="page-top-header">
-                <a href="#toc">JavaScript (ES6+)</a>
-                <span>18. Mini Projects</span>
-            </header>
-
-            <h2 class="ch-title">18. គម្រោងអនុវត្តជាក់ស្តែង (Mini Projects)</h2>
-
-            <p class="step-heading">គម្រោងទី ១៖ កម្មវិធីកត់ត្រាការងារ (To-Do List + localStorage)</p>
-            <ul class="step-list">
-                <li><strong>មុខងារ៖</strong> បញ្ចូលការងារថ្មីតាម Form, បង្ហាញបញ្ជីការងារលើអេក្រង់, ចុចលុបការងារ
-                    និងរក្សាទុកទិន្នន័យជាប់ក្នុង <code class="ic">localStorage</code>។</li>
-                <li><strong>ជំនាញប្រើប្រាស់៖</strong> DOM Manipulation, <code class="ic">submit</code> Event, Array
-                    <code class="ic">push/filter</code> និង <code class="ic">JSON.stringify/parse</code>។
-                </li>
-            </ul>
-
-            <p class="step-heading">គម្រោងទី ២៖ កម្មវិធីស្វែងរកព័ត៌មានអ្នកប្រើប្រាស់ (User Directory + Fetch API)</p>
-            <div class="code-box">
-                <pre><span class="t-com">// កូដគំរូស្នូលសម្រាប់គម្រោងទី ២ (ទាញ API &amp; បង្ហាញលើ DOM)</span>
-<span class="t-kw">async function</span> <span class="t-fn">loadUsers</span>() {
-  <span class="t-kw">const</span> listEl = document.<span class="t-fn">querySelector</span>(<span class="t-str">"#userList"</span>);
-  <span class="t-kw">try</span> {
-    <span class="t-kw">const</span> res = <span class="t-kw">await</span> <span class="t-fn">fetch</span>(<span class="t-str">"https://jsonplaceholder.typicode.com/users"</span>);
-    <span class="t-kw">const</span> users = <span class="t-kw">await</span> res.<span class="t-fn">json</span>();
-    listEl.innerHTML = users.<span class="t-fn">map</span>(u =&gt; `&lt;li&gt;${u.name} (${u.email})&lt;/li&gt;`).<span class="t-fn">join</span>(<span class="t-str">""</span>);
-  } <span class="t-kw">catch</span> (err) {
-    listEl.innerHTML = `&lt;li style="color:red"&gt;បរាជ័យ៖ ${err.message}&lt;/li&gt;`;
-  }
-}</pre>
-            </div>
-
-            <div class="summary-box">
-                <strong>ជំហានបន្ទាប់៖</strong> ក្រោយបញ្ចប់គម្រោងទាំង ២ នេះ អ្នកមានគ្រឹះរឹងមាំគ្រប់គ្រាន់ដើម្បីបន្តសិក្សា
-                <strong>React.js</strong> ឬ <strong>Node.js &amp; Express.js</strong> ប្រកបដោយទំនុកចិត្ត!
-            </div>
-        </div>
-
-        <footer class="page-foot">
-            <span class="author-credit">រៀបចំដោយ៖ លាត ប្រុស</span>
-            <span class="page-num">ទំព័រ 21</span>
-        </footer>
-    </section>
-
-    <!-- ====================================================================
-         ទំព័រ 22: THANK YOU PAGE
+         ទំព័រ 20: THANK YOU PAGE
          ==================================================================== -->
     <section class="page thank-you-page">
         <header class="page-top-header">
             <a href="#toc">JavaScript (ES6+)</a>
-            <span>បញ្ចប់មេរៀន</span>
+            <span>ចប់មេរៀន</span>
         </header>
 
         <div class="thank-you-box">
             <div class="cover-badge" style="margin-bottom: 14px;">FRONTEND &amp; CORE PROGRAMMING</div>
             <h2 class="thank-you-title">សូមអរគុណ!</h2>
-            <p class="thank-you-subtitle">អបអរសាទរ! អ្នកបានបញ្ចប់មេរៀនមូលដ្ឋានគ្រឹះទាំង ១៨ ជំពូក</p>
+            <p class="thank-you-subtitle">អបអរសាទរ! អ្នកបានបញ្ចប់មេរៀនមូលដ្ឋានគ្រឹះទាំង ១៦ ជំពូក</p>
             <p class="thank-you-desc">
                 សូមអរគុណសម្រាប់ការខិតខំប្រឹងប្រែងសិក្សាមេរៀន <strong>JavaScript (ES6+)</strong> ពីដើមដល់ចប់។
                 សង្ឃឹមថាចំណេះដឹង និងលំហាត់អនុវត្តទាំងអស់នៅក្នុងឯកសារនេះ
@@ -1549,7 +1448,7 @@ console.<span class="t-fn">log</span>(<span class="t-str">"២. បន្តទ�
 
         <footer class="page-foot ty-foot">
             <span class="author-credit">រៀបចំដោយ៖ លាត ប្រុស</span>
-            <span class="page-num">ទំព័រ 22</span>
+            <span class="page-num">ទំព័រ 20</span>
         </footer>
     </section>
 
